@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#FF5A1F">
-<meta name="app-version" content="1">
+<meta name="app-version" content="1.1">
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-180.png">
 <title>龜兔賽跑 / The Tortoise and the Hare</title>
@@ -131,6 +131,8 @@ header.bar .ver{font-size:.7rem;opacity:.55;color:var(--ink)}
 #gate p{margin:0 0 1rem;font-size:1.05rem;line-height:1.5;color:var(--ink)}
 #gate button{min-height:52px;width:100%;font-size:1.2rem;font-weight:800;border:none;border-radius:18px;
   background:var(--btn);color:#fff;cursor:pointer;box-shadow:0 5px 0 rgba(0,0,0,.2)}
+#backHub{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;margin-top:8px;border-radius:999px;color:#5a3d8a;font-size:clamp(16px,3.2vh,22px);font-weight:800;text-decoration:underline;background:rgba(255,255,255,.75)}
+#backHub:focus-visible{outline:4px solid #3b2c4a;outline-offset:3px}
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
 @media (max-height:520px){
   .caption{font-size:.92rem;max-height:32%}
@@ -145,6 +147,7 @@ header.bar .ver{font-size:.7rem;opacity:.55;color:var(--ink)}
     <h2 id="gate-title">龜兔賽跑</h2>
     <p>無障礙親子共讀繪本。撳「開始」就會播廣東話旁白同短短卡通音效。用大掣、雙擊或三指左右滑翻頁。</p>
     <button type="button" id="start-btn">開始共讀 ▶</button>
+    <a id="backHub" href="https://julianzhumin.github.io/AstraGarten/">返回星星學樂園</a>
   </div>
 </div>
 
@@ -154,7 +157,7 @@ header.bar .ver{font-size:.7rem;opacity:.55;color:var(--ink)}
     <div class="toggles">
       <button type="button" id="btn-tips" aria-pressed="true" title="互動貼士">貼士開</button>
     </div>
-    <span class="ver" aria-hidden="true">v1</span>
+    <span class="ver" aria-hidden="true">v1.1</span>
   </header>
 
   <main id="stage" aria-live="polite">
@@ -390,7 +393,7 @@ header.bar .ver{font-size:.7rem;opacity:.55;color:var(--ink)}
 
 <script>
 (function () {
-  var APP_VERSION = '1';
+  var APP_VERSION = '1.1';
   var LAST_PAGE = 12;
   var HUB = 'https://julianzhumin.github.io/AstraGarten/';
   var page = 0;
